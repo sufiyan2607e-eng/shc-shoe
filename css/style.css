@@ -1,0 +1,82 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    background-color: rgb(156, 150, 150);
+    justify-content: space-between;
+    padding-right: 40px;
+}
+
+ul{
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li{
+    padding-top:  25px;
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+.hero{
+    background-image: url(../images/bg.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 700px;
+}
+
+.hero-con{
+    background-color: rgba(218, 207, 207, 0.927);
+    height: 350px;
+    width: 800px;
+    position: relative;
+    border-radius: 20px;
+    border: 3px solid rgba(0, 0, 0, 0.882);
+    top: 200px;
+    left: 265px;
+    padding: 10px 15px;
+    box-shadow: 0 0 100px black;
+}
+
+.hero-con h2{
+    text-align: center;
+    padding-top: 20px;
+    font-weight: bold;
+    font-size: 40px;
+    padding-bottom: 5px;
+}
+
+.hero-con p{
+    text-align: center;
+    padding-top: 20px;
+    font-size: 18px;
+}
+
+.hero-con h5{
+    text-align: center;
+    padding-top: 20px;
+    font-size: 18px;
+}
+
+.pro{
+    background-color: white;
+    width: 100%;
+    height: 700px;    
+}
+
+.cards{
+    background-color: brown;
+    width: 200px;
+    height: 200px;
+    margin-top: 350px;
+}
